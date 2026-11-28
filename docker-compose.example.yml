@@ -1,0 +1,27 @@
+services:
+  duckdns:
+    image: dgcosenza/duckdns:latest
+    container_name: duckdns
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp
+    environment:
+      TZ: "Etc/UTC"
+      SUBDOMAINS: "example-subdomain"
+      TOKEN_FILE: "/run/secrets/duckdns_token"
+      UPDATE_IP: "ipv4"
+      INTERVAL: "300"
+      LOG_FILE: "false"
+    secrets:
+      - duckdns_token
+    volumes:
+      - ./config:/config
+
+secrets:
+  duckdns_token:
+    file: ./secrets/duckdns_token.txt
