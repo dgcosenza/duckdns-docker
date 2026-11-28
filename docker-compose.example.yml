@@ -20,8 +20,11 @@ services:
     secrets:
       - duckdns_token
     volumes:
-      - ./config:/config
+      - duckdns_config:/config
 
 secrets:
   duckdns_token:
     file: ./secrets/duckdns_token.txt
+
+volumes:
+  duckdns_config:
