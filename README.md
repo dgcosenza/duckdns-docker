@@ -75,6 +75,9 @@ Pin production deployments by immutable digest: `dgcosenza/duckdns@sha256:<diges
 
 ## Quick Start
 
+> **Volume ownership note:** `docker-compose.example.yml` defaults to a named Docker volume so non-root runtime permissions (`1000:1000`) are initialized automatically; if switching to a host bind mount, pre-create the directory owned by `1000:1000` (`mkdir -p ./data && chown 1000:1000 ./data`) before `docker compose up -d`.
+
+
 ```bash
 mkdir -p ./secrets ./config
 printf '%s\n' '<your-duckdns-token>' > ./secrets/duckdns_token.txt
