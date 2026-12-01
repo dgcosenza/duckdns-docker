@@ -33,7 +33,7 @@ A minimal, rootless, read-only-rootfs-compatible **DuckDNS** dynamic DNS updater
 
 - **Docker Hub:** [`dgcosenza/duckdns`](https://hub.docker.com/r/dgcosenza/duckdns)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/duckdns`](https://github.com/dgcosenza/duckdns-docker/pkgs/container/duckdns) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/duckdns`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/duckdns`](https://gitlab.com/dgcosenza/containers/container_registry/13089844) (identical signed digest)
 - **Source Repository:** [`dgcosenza/duckdns-docker`](https://github.com/dgcosenza/duckdns-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A minimal, rootless, read-only-rootfs-compatible **DuckDNS** dynamic DNS updater
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/duckdns`), **GHCR** (`ghcr.io/dgcosenza/duckdns`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/duckdns`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -158,6 +160,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/duckdns-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/duckdns:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/duckdns:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/duckdns:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/duckdns:latest --owner dgcosenza
 ```
