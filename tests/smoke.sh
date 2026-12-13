@@ -64,7 +64,7 @@ fi
 
 echo "==> Verifying non-root execution (UID 1000) and zero secret leakage in logs"
 [ "$(docker exec "$CTR" id -u)" = "1000" ]
-if docker logs "$CTR" 2>&1 | grep -q "smoke-secret-token-value"; then
+if docker logs "$CTR" 2>&1 | grep "smoke-secret-token-value" >/dev/null; then
   echo "ERROR: token leaked in container logs!" >&2
   exit 1
 fi
