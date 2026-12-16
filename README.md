@@ -50,9 +50,9 @@ A minimal, rootless, read-only-rootfs-compatible **DuckDNS** dynamic DNS updater
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 37.1 MB, arm64: 116.9 MB` |
 | Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/duckdns@sha256:4bdd50955f7c733f1e465dc7ac23489a32082982e3ca2e3be5b521eb6603fe5c` |
-| GHCR mirror | `ghcr.io/dgcosenza/duckdns@sha256:4bdd50955f7c733f1e465dc7ac23489a32082982e3ca2e3be5b521eb6603fe5c` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/duckdns@sha256:4bdd50955f7c733f1e465dc7ac23489a32082982e3ca2e3be5b521eb6603fe5c` |
+| Published multi-arch digest | `dgcosenza/duckdns@sha256:22010918740ed3254d1f417ab968556b74f4b3ce8481d83d387d5d0108a06ff0` |
+| GHCR mirror | `ghcr.io/dgcosenza/duckdns@sha256:22010918740ed3254d1f417ab968556b74f4b3ce8481d83d387d5d0108a06ff0` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/duckdns@sha256:22010918740ed3254d1f417ab968556b74f4b3ce8481d83d387d5d0108a06ff0` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (14 upstream-unfixed) |
 <!-- versions:end -->
