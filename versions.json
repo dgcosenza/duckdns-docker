@@ -23,10 +23,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-14",
-  "built_at_utc": "2026-12-14T22:21:03Z",
-  "image_digest": "dgcosenza/duckdns@sha256:9a9f0824eab607341ee018f3bdaa5970d71271552e9e8009d38717dc8266d795",
-  "ghcr_digest": "ghcr.io/dgcosenza/duckdns@sha256:9a9f0824eab607341ee018f3bdaa5970d71271552e9e8009d38717dc8266d795",
+  "build_date": "2026-12-16",
+  "built_at_utc": "2026-12-16T01:02:57Z",
+  "image_digest": "dgcosenza/duckdns@sha256:4bdd50955f7c733f1e465dc7ac23489a32082982e3ca2e3be5b521eb6603fe5c",
+  "ghcr_digest": "ghcr.io/dgcosenza/duckdns@sha256:4bdd50955f7c733f1e465dc7ac23489a32082982e3ca2e3be5b521eb6603fe5c",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
@@ -41,6 +41,7 @@
     "CVE-2026-78409",
     "CVE-2026-78410",
     "CVE-2026-8458",
+    "CVE-2026-91094",
     "CVE-2026-9538"
   ]
 }
