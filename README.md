@@ -51,12 +51,15 @@ A minimal, rootless, read-only-rootfs-compatible **DuckDNS** dynamic DNS updater
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 37.1 MB, arm64: 116.8 MB` |
-| Last verified build (UTC) | `2026-12-20` |
-| Published multi-arch digest | `dgcosenza/duckdns@sha256:67e2c6c4555fb8427cc73494f66f810eceb83f6cd586d3259fe897cc796e9992` |
-| GHCR mirror | `ghcr.io/dgcosenza/duckdns@sha256:67e2c6c4555fb8427cc73494f66f810eceb83f6cd586d3259fe897cc796e9992` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/duckdns@sha256:67e2c6c4555fb8427cc73494f66f810eceb83f6cd586d3259fe897cc796e9992` |
+| Last verified build (UTC) | `2026-12-21` |
+| Published multi-arch digest | `dgcosenza/duckdns@sha256:aac35245ef495ae973f1ad68d33e93b57d3e771bf89057c361903d76f552f694` |
+| GHCR mirror | `ghcr.io/dgcosenza/duckdns@sha256:aac35245ef495ae973f1ad68d33e93b57d3e771bf89057c361903d76f552f694` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/duckdns@sha256:aac35245ef495ae973f1ad68d33e93b57d3e771bf89057c361903d76f552f694` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (18 upstream-unfixed) |
+
+**Recent upstream changes:**
+- Refreshed debian:trixie-slim base image digest.
 <!-- versions:end -->
 
 ## Supported Tags
